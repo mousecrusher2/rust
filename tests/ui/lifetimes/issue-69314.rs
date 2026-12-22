@@ -1,4 +1,5 @@
 //@ run-rustfix
+//@ rustfix-only-machine-applicable
 //@ edition:2021
 #![allow(dead_code, unused_mut, unused_variables)]
 struct A {}

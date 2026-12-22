@@ -1,5 +1,5 @@
 error[E0726]: implicit elided lifetime not allowed here
-  --> $DIR/issue-69314.rs:18:20
+  --> $DIR/issue-69314.rs:19:20
    |
 LL |     async fn f2(m: Msg) {}
    |                    ^^^ expected lifetime parameter

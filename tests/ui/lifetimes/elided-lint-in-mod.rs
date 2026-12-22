@@ -1,3 +1,5 @@
+//@ run-rustfix
+//@ rustfix-only-machine-applicable
 struct Foo<'a>(&'a ());
 
 fn test(_: Foo) {}

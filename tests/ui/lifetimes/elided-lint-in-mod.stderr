@@ -1,5 +1,5 @@
 error: hidden lifetime parameters in types are deprecated
-  --> $DIR/elided-lint-in-mod.rs:7:24
+  --> $DIR/elided-lint-in-mod.rs:9:24
    |
 LL |     fn test2(_: super::Foo) {}
    |                 -------^^^
@@ -7,7 +7,7 @@ LL |     fn test2(_: super::Foo) {}
    |                 expected lifetime parameter
    |
 note: the lint level is defined here
-  --> $DIR/elided-lint-in-mod.rs:5:8
+  --> $DIR/elided-lint-in-mod.rs:7:8
    |
 LL | #[deny(elided_lifetimes_in_paths)]
    |        ^^^^^^^^^^^^^^^^^^^^^^^^^

@@ -66,6 +66,7 @@ pub struct ExpectedLifetimeParameter {
         [1] lifetime
         *[other] lifetimes
     }",
+    applicability = "machine-applicable",
     code = "{suggestion}",
     style = "verbose"
 )]
